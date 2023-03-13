@@ -3,6 +3,7 @@
 Zakres udziałowców i cele projektu:
 ***
 Udziałowcy: Andrzej Nawalaniec
+
 Odpowiedzialności:
 
 * Przygotowanie danych
