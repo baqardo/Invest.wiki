@@ -22,7 +22,7 @@
 ### Wizja projektu
 Aplikacja "Invest" będzie narzędziem pozwalającym na analizę sytuacji firm z różnych gałęzi rynku. Będą mogły z niej korzystać osoby które wykupią subskrypcję do usługi. Narzędzie umożliwi podgląd wskaźników określających jak dobrze firma radzi sobie na rynku, a także jak radzi sobie na tle innych firm oraz czy jej akcje są przewartościowane a może niedowartościowane. Dodatkowo będzie możliwość analizy trendów całej gałęzi przemysłu - czy wartość produktów i przedsiębiorstw ogółem rośnie czy spada i jak to ma się do cen z innych gałęzi, a także porównanie z niektórymi zasobami takimi jak złoto czy dolar (czy wzrost wartości w danej gałęzi przemysłu jest skorelowany ze wzrostem cen złota, a może spadkiem wartości dolara). 
 
-Moje narzędzie umożliwi kompleksową analizę sytuacji firm na rynku i dzięki temu zwiększy prawdopodobieństwo zysku z inwestycji w akcje.
+Moje narzędzie umożliwi kompleksową analizę sytuacji firm na rynku i dzięki temu pozwala znaleźć interesujące firmy w których akcje warto zainwestować.
 
 Użytkownicy po wykupieniu subskrypcji, będą mogli (po zalogowaniu) uzyskać dostęp do narzędzi umożliwiających analizę wybranego przedsiębiorstwa. 
 
