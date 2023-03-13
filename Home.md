@@ -26,3 +26,7 @@ Moje narzędzie umożliwi kompleksową analizę sytuacji firm na rynku i dzięki
 
 Użytkownicy po wykupieniu subskrypcji, będą mogli (po zalogowaniu) uzyskać dostęp do narzędzi umożliwiających analizę wybranego przedsiębiorstwa. 
 
+### Cel strategiczny i warunki
+1. Aplikacja ma umożliwić użytkownikowi logowanie oraz rejestracje
+1. Aplikacja ma umożliwiać zakup subskrypcji która da pełny dostęp do wszystkich jej funkcji
+1. 
