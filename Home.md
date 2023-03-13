@@ -31,3 +31,23 @@ Użytkownicy po wykupieniu subskrypcji, będą mogli (po zalogowaniu) uzyskać d
 1. Aplikacja ma umożliwiać wybranie firmy lub gałęzi przemysłu i ich analizę. Po osiągnięciu celu aplikacja będzie gotowa w 40%
 1. Aplikacja ma dostarczać różnorakie wskaźniki prezentowane w różnych formach takich jak np. wykresy. Po osiągnięciu celu aplikacja będzie gotowa w 100%
 
+### Zakres projektu i jego granice:
+
+1. Przygotowanie danych
+1. Tworzenie struktury bazy danych T-SQL
+1. Obsłużenie danych w narzędziu Power BI
+1. Wizualizacja danych za pomocą narzędzia Power BI
+1. Utworzenie modelu danych na serwerze
+1. Zintegrowanie serwera z narzędziem Power BI
+1. Obsługa zapytań kierowanych do serwera
+1. Obsługa danych uzyskanych z serwera
+1. Utworzenie widoków do prezentacji otrzymanych danych
+1. Utworzenie systemu logowanie
+1. Umożliwienie zakupu subskrypcji
+
+### Fazy projektu
+Zaprojektowanie aplikacji
+Utworzenie projektu na platformie GitHub
+Zebranie danych
+Utworzenie struktury danych
+Odwzorowanie struktury bazy danych w aplikacji
